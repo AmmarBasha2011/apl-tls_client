@@ -1,20 +1,20 @@
 {
-  "name": "tls_client",
-  "package": "tls_client",
-  "version": "1.0.0",
-  "title": "مكتبة tls_client — مكتبة tls_client للغة APL للغة APL",
-  "description": "مكتبة tls_client للغة APL. كلمات عربية للغة APL تلف حزمة tls_client.",
-  "entry": "tls_client_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tls_client"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tls_client"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tls_client"
+ "name": "tls_client",
+ "package": "tls_client",
+ "version": "1.0.0",
+ "title": "مكتبة tls_client للغة APL",
+ "description": "مكتبة tls_client للغة APL. كلمات عربية للغة APL تلف حزمة tls_client.",
+ "entry": "tls_client_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tls_client"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tls_client"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tls_client"
 }
